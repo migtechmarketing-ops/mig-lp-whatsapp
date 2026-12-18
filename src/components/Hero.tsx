@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { t } from '@/i18n'
 
 // O link do WhatsApp (com a mensagem do parceiro) vem do <meta> do index.html,
 // trocado por LP no deploy. Ver partners.json e deploy-all.mjs.
@@ -117,7 +118,7 @@ function HubspotForm() {
             className="mt-3 flex items-center justify-center gap-[10px] w-full h-[51px] rounded-[12px] bg-[#25D366] text-white text-[15px] font-[450] transition-colors hover:bg-[#1eb85a]"
           >
             <WhatsAppIcon className="w-[20px] h-[20px]" />
-            Continuar no WhatsApp
+            {t.whatsappButton}
           </a>
         )}
       </div>
@@ -143,14 +144,13 @@ export default function Hero() {
             <div className="max-w-[760px] text-left">
               <Animate delay={300} direction="up">
                 <h1 className="text-white text-[30px] sm:text-[42px] md:text-[52px] lg:text-[58px] font-black leading-[1.05] mb-5 sm:mb-8">
-                  Sua jornada de imigração profissional para os EUA começa com estratégia
+                  {t.heroTitle}
                 </h1>
               </Animate>
 
               <Animate delay={500} direction="up">
                 <p className="text-white/80 text-[16px] sm:text-[18px] md:text-[20px] font-[450] leading-[1.3] max-w-[560px]">
-                  Converse com um especialista da MIG e descubra quais caminhos existem para sua profissão e qual pode
-                  ser o próximo passo da sua preparação.
+                  {t.heroText}
                 </p>
               </Animate>
             </div>
